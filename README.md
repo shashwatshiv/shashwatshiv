@@ -1,29 +1,21 @@
-<h1 align="center">Hi 👋, I'm shashwat</h1>
-<h3 align="center">A half soy half cracked fullstack developer from Indore, India</h3>
+<h1 align="center">Hi, I'm Shashwat</h1>
+<h3 align="center">A builder,developer and curious fella from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shashwatshiv&label=Profile%20views&color=0d77e7&style=plastic" alt="shashwatshiv" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=shashwatshiv&label=Profile%20views&color=0d77e7&style=plastic" alt="shashwat_twts" /> </p>
 
-<p align="left"> <a href="https://twitter.com/shashwatshiv" target="blank"><img src="https://img.shields.io/twitter/follow/shashwatshiv?logo=twitter&style=for-the-badge" alt="shashwatshiv" /></a> </p>
-
-- 🔭 I’m currently working on **myself**
-
-- 🌱 I’m currently learning **software development and engineering**
-
-- 👨‍💻 All of my projects are available at [shashwatshiv.tech](https://shashwatshiv.tech/)
-
-- 📝 I regularly write articles on [shashwatshiv.tech/blogs](https://shashwatshiv.tech/blogs)
+<p align="left"> <a href="https://twitter.com/shashwat_twts" target="blank"><img src="https://img.shields.io/twitter/follow/shashwatshiv?logo=twitter&style=for-the-badge" alt="shashwatshiv" /></a> </p>
 
 - 💬 Ask me about **tech trends,F1,science,cinema & philosophy**
 
+- 👨‍💻 All of my projects are available at [shashwat.page](https://shashwat.page/)
+
+- 📝 I regularly write articles on [shashwat.page/blogs](https://shashwat.page/blogs)
+
 - 📫 How to reach me **shashwat02infinity@gmail.com**
-
-- 📄 Know about my experiences [to be added soon :)](to be added soon :))
-
-- ⚡ Fun fact **i hate bugs :(**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/shashwatshiv"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shashwatshiv" height="30" width="40" /></a>
+<a href="https://twitter.com/shashwat_twts"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shashwatshiv" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/shashwatshiv" ><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shashwatshiv" height="30" width="40" /></a>
 </p>
 
