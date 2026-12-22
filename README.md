@@ -43,4 +43,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shashwatshiv&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="shashwatshiv" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shashwatshiv&show_icons=true&theme=tokyonight&locale=en" alt="shashwatshiv" /></p>
+
